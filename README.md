@@ -13,6 +13,7 @@ Use `/add-skill` with a folder URL from this repository:
 /add-skill https://github.com/zimaaa-dev/skilss/tree/main/skills/perfect-docs
 /add-skill https://github.com/zimaaa-dev/skilss/tree/main/skills/frontend-design
 /add-skill https://github.com/zimaaa-dev/skilss/tree/main/skills/webapp-testing
+/add-skill https://github.com/zimaaa-dev/skilss/tree/main/skills/copywriting
 ```
 
 Start a new conversation after installing a skill so Lemon Code reloads it.
@@ -27,6 +28,7 @@ Start a new conversation after installing a skill so Lemon Code reloads it.
 | `perfect-docs` | Audit and structure developer documentation | [mattpocock/skills](https://github.com/mattpocock/skills) |
 | `frontend-design` | Create distinctive, brief-led web interfaces | [anthropics/skills](https://github.com/anthropics/skills) |
 | `webapp-testing` | Browser-based testing of static and dynamic web apps with Playwright | [anthropics/skills](https://github.com/anthropics/skills) |
+| `copywriting` | Russian-language website copywriting: homepages, landing pages, service and product pages, headlines and CTAs | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) |
 
 ## Notes
 
